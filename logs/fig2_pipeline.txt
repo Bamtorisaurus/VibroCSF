@@ -1,0 +1,4 @@
+A  C1 home             ( 420, 360)  mean rho 1.71  surviving 94.9 %  V_rep 52
+B  S1 home             ( 420,1320)  mean rho 4.68  surviving 46.6 %  V_rep 0.432
+pool 299 patches
+wrote figures/fig1_pipeline.png, model_calc/fig2.json

@@ -1,0 +1,5 @@
+wrote fig5_band_profile.png
+wrote fig6_direction_spread.png
+  means -8.9 .. +9.5 pp
+  extremes -52.5 .. +69.1 pp
+  >10 pp  46.6 .. 66.2 %

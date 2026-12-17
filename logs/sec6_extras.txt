@@ -1,0 +1,14 @@
+Table 2  1.0 deg  N  60  floor 2.00  mean surviving 52.7 %  <50% 34.9 %
+Table 2  1.5 deg  N  90  floor 1.33  mean surviving 55.7 %  <50% 38.8 %
+Table 2  2.0 deg  N 120  floor 1.00  mean surviving 57.2 %  <50% 22.6 %
+Table 2  3.0 deg  N 180  floor 0.67  mean surviving 57.5 %  <50% 22.2 %
+Table 4  q 5  at (120,180)  rho 2.06  surviving 83.3 %  V 3.57
+Table 4  q35  at (240,480)  rho 3.40  surviving 63.6 %  V 0.89
+Table 4  q65  at (420,240)  rho 3.92  surviving 69.0 %  V 1.05
+Table 4  q95  at (60,420)  rho 4.63  surviving 57.2 %  V 0.48
+6.2 pair  fail (720,0) surv 60.4 V 0.44  |  pass (300,480) surv 60.3 V 1.04
+fine band  PPD 45  surviving (vertical) 46.4 %  residue h-v +0.3 pp
+fine band  PPD 60  surviving (vertical) 48.3 %  residue h-v +6.8 pp
+fine band  PPD 82  surviving (vertical) 47.4 %  residue h-v +23.5 pp
+fine band  PPD 60  uncapped (to Nyquist) 21.5 %  vs capped 48.3 %
+wrote model_calc/sec6_extras.json

@@ -1,0 +1,63 @@
+S1  kelly              dir mean   +9.5  >10pp  56.0%  surv(V)  40.3%  rank r dir 1.000  loss_v 1.000
+S1  stela L=200 A=1    dir mean   +6.1  >10pp  49.0%  surv(V)  41.9%  rank r dir 0.774  loss_v 0.837
+S1  stela L=50 A=1     dir mean   +6.8  >10pp  47.0%  surv(V)  31.3%  rank r dir 0.567  loss_v 0.599
+S1  stela L=500 A=1    dir mean   +4.1  >10pp  45.0%  surv(V)  48.9%  rank r dir 0.742  loss_v 0.808
+S1  stela L=200 A=0.4  dir mean   +1.7  >10pp  38.1%  surv(V)  33.8%  rank r dir 0.355  loss_v 0.469
+S1  stela L=200 A=4    dir mean  +11.2  >10pp  49.5%  surv(V)  53.0%  rank r dir 0.797  loss_v 0.748
+
+S2  kelly              dir mean   +4.7  >10pp  50.4%  surv(V)  44.0%  rank r dir 1.000  loss_v 1.000
+S2  stela L=200 A=1    dir mean   +2.3  >10pp  45.1%  surv(V)  46.4%  rank r dir 0.877  loss_v 0.898
+S2  stela L=50 A=1     dir mean   +5.0  >10pp  48.1%  surv(V)  35.5%  rank r dir 0.808  loss_v 0.746
+S2  stela L=500 A=1    dir mean   +1.3  >10pp  41.0%  surv(V)  51.6%  rank r dir 0.826  loss_v 0.876
+S2  stela L=200 A=0.4  dir mean   +0.4  >10pp  40.6%  surv(V)  37.9%  rank r dir 0.633  loss_v 0.786
+S2  stela L=200 A=4    dir mean   +3.6  >10pp  47.4%  surv(V)  55.6%  rank r dir 0.881  loss_v 0.829
+
+S3  kelly              dir mean   +5.5  >10pp  46.7%  surv(V)  44.3%  rank r dir 1.000  loss_v 1.000
+S3  stela L=200 A=1    dir mean   +3.4  >10pp  43.7%  surv(V)  46.2%  rank r dir 0.904  loss_v 0.910
+S3  stela L=50 A=1     dir mean   +3.2  >10pp  40.3%  surv(V)  37.1%  rank r dir 0.718  loss_v 0.700
+S3  stela L=500 A=1    dir mean   +2.7  >10pp  41.9%  surv(V)  51.3%  rank r dir 0.850  loss_v 0.878
+S3  stela L=200 A=0.4  dir mean   +1.2  >10pp  32.8%  surv(V)  39.0%  rank r dir 0.599  loss_v 0.578
+S3  stela L=200 A=4    dir mean   +5.5  >10pp  46.0%  surv(V)  55.9%  rank r dir 0.789  loss_v 0.869
+
+M1  kelly              dir mean   +8.6  >10pp  46.6%  surv(V)  57.2%  rank r dir 1.000  loss_v 1.000
+M1  stela L=200 A=1    dir mean   +5.3  >10pp  43.6%  surv(V)  61.8%  rank r dir 0.944  loss_v 0.801
+M1  stela L=50 A=1     dir mean  +10.0  >10pp  46.6%  surv(V)  51.4%  rank r dir 0.952  loss_v 0.836
+M1  stela L=500 A=1    dir mean   +1.4  >10pp  35.3%  surv(V)  68.7%  rank r dir 0.892  loss_v 0.729
+M1  stela L=200 A=0.4  dir mean   +7.2  >10pp  40.6%  surv(V)  54.0%  rank r dir 0.911  loss_v 0.807
+M1  stela L=200 A=4    dir mean   +3.4  >10pp  39.1%  surv(V)  70.4%  rank r dir 0.838  loss_v 0.770
+
+M2  kelly              dir mean   +6.7  >10pp  46.9%  surv(V)  58.0%  rank r dir 1.000  loss_v 1.000
+M2  stela L=200 A=1    dir mean   +4.1  >10pp  26.9%  surv(V)  61.2%  rank r dir 0.895  loss_v 0.839
+M2  stela L=50 A=1     dir mean   +8.1  >10pp  43.8%  surv(V)  51.0%  rank r dir 0.939  loss_v 0.834
+M2  stela L=500 A=1    dir mean   +1.3  >10pp  16.2%  surv(V)  67.7%  rank r dir 0.646  loss_v 0.727
+M2  stela L=200 A=0.4  dir mean   +7.1  >10pp  31.5%  surv(V)  52.5%  rank r dir 0.752  loss_v 0.812
+M2  stela L=200 A=4    dir mean   +1.0  >10pp  23.8%  surv(V)  70.7%  rank r dir 0.740  loss_v 0.862
+
+M3  kelly              dir mean   +8.7  >10pp  48.6%  surv(V)  70.7%  rank r dir 1.000  loss_v 1.000
+M3  stela L=200 A=1    dir mean   +7.8  >10pp  43.6%  surv(V)  73.1%  rank r dir 0.942  loss_v 0.846
+M3  stela L=50 A=1     dir mean   +9.9  >10pp  50.7%  surv(V)  63.7%  rank r dir 0.889  loss_v 0.818
+M3  stela L=500 A=1    dir mean   +5.9  >10pp  35.0%  surv(V)  78.3%  rank r dir 0.850  loss_v 0.725
+M3  stela L=200 A=0.4  dir mean   +7.5  >10pp  42.1%  surv(V)  66.9%  rank r dir 0.895  loss_v 0.694
+M3  stela L=200 A=4    dir mean   +7.0  >10pp  37.9%  surv(V)  79.3%  rank r dir 0.892  loss_v 0.914
+
+C1  kelly              dir mean   -8.9  >10pp  51.2%  surv(V)  82.6%  rank r dir 1.000  loss_v 1.000
+C1  stela L=200 A=1    dir mean  -10.0  >10pp  50.0%  surv(V)  77.9%  rank r dir 0.960  loss_v 0.906
+C1  stela L=50 A=1     dir mean  -13.7  >10pp  53.6%  surv(V)  71.2%  rank r dir 0.934  loss_v 0.862
+C1  stela L=500 A=1    dir mean   -8.2  >10pp  46.4%  surv(V)  81.5%  rank r dir 0.931  loss_v 0.883
+C1  stela L=200 A=0.4  dir mean  -12.1  >10pp  53.6%  surv(V)  74.0%  rank r dir 0.961  loss_v 0.870
+C1  stela L=200 A=4    dir mean   -8.3  >10pp  44.0%  surv(V)  82.3%  rank r dir 0.942  loss_v 0.950
+
+C2  kelly              dir mean   -8.2  >10pp  51.2%  surv(V)  79.6%  rank r dir 1.000  loss_v 1.000
+C2  stela L=200 A=1    dir mean  -10.2  >10pp  51.2%  surv(V)  76.7%  rank r dir 0.988  loss_v 0.744
+C2  stela L=50 A=1     dir mean  -10.2  >10pp  58.3%  surv(V)  70.0%  rank r dir 0.959  loss_v 0.704
+C2  stela L=500 A=1    dir mean   -8.5  >10pp  52.4%  surv(V)  80.4%  rank r dir 0.990  loss_v 0.848
+C2  stela L=200 A=0.4  dir mean  -10.3  >10pp  53.6%  surv(V)  72.8%  rank r dir 0.977  loss_v 0.670
+C2  stela L=200 A=4    dir mean   -8.0  >10pp  51.2%  surv(V)  80.3%  rank r dir 0.992  loss_v 0.909
+
+C3  kelly              dir mean   -4.1  >10pp  66.2%  surv(V)  70.9%  rank r dir 1.000  loss_v 1.000
+C3  stela L=200 A=1    dir mean   -3.5  >10pp  75.7%  surv(V)  67.6%  rank r dir 0.977  loss_v 0.949
+C3  stela L=50 A=1     dir mean   -4.2  >10pp  70.3%  surv(V)  60.0%  rank r dir 0.961  loss_v 0.842
+C3  stela L=500 A=1    dir mean   -3.6  >10pp  70.3%  surv(V)  72.2%  rank r dir 0.970  loss_v 0.908
+C3  stela L=200 A=0.4  dir mean   -3.2  >10pp  71.6%  surv(V)  62.9%  rank r dir 0.983  loss_v 0.937
+C3  stela L=200 A=4    dir mean   -3.9  >10pp  70.3%  surv(V)  72.5%  rank r dir 0.974  loss_v 0.915
+

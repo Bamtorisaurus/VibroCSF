@@ -1,0 +1,8 @@
+ANDERSSON  ppd 69.39  index 14.29 c/deg (Exp1-2), 21.32 (Exp3)  ceiling 10
+  mean |cos| in 1-10 : horizontal 0.593  oblique_up 0.639  oblique_down 0.639  vertical 0.643
+  mean |cos| in 1-30 : horizontal 0.836  oblique_up 0.679  oblique_down 0.679  vertical 0.310
+LIN  ppd 31.07
+  row fundamental  : 6 pt 6.99 c/deg  9 pt 4.66 c/deg  12 pt 3.49 c/deg
+  row energy share : 6_1 0.221%  6_2 0.483%  6_4 0.777%  9_1 0.823%  9_2 1.529%  9_4 2.065%  12_1 0.626%  12_2 1.249%  12_4 1.792%
+  peak: grand V-H -0.0031  horizontal-worse 108/180  | by digits 1:+0.0643  2:-0.0104  4:-0.0631
+  peak_to_peak: grand V-H +0.0095  horizontal-worse 117/180  | by digits 1:+0.0577  2:-0.0018  4:-0.0274

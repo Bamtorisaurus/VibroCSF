@@ -1,0 +1,64 @@
+S1  cosine (baseline)  mean   +9.5  >10pp  56.0%  surviving  40.3%  rank r vs baseline 1.000
+S1  |cos t|^0.5        mean   +9.7  >10pp  54.2%  surviving  39.0%  rank r vs baseline 0.980
+S1  |cos t|^2          mean   +9.0  >10pp  54.7%  surviving  41.5%  rank r vs baseline 0.983
+S1  pedestal 0.1       mean   +9.8  >10pp  53.5%  surviving  40.2%  rank r vs baseline 0.973
+S1  pedestal 0.2       mean   +8.2  >10pp  48.0%  surviving  40.2%  rank r vs baseline 0.932
+S1  pedestal 0.3       mean   +7.0  >10pp  42.0%  surviving  40.0%  rank r vs baseline 0.915
+
+S2  cosine (baseline)  mean   +4.7  >10pp  50.4%  surviving  44.0%  rank r vs baseline 1.000
+S2  |cos t|^0.5        mean   +5.1  >10pp  47.2%  surviving  42.4%  rank r vs baseline 0.989
+S2  |cos t|^2          mean   +3.6  >10pp  44.2%  surviving  45.5%  rank r vs baseline 0.979
+S2  pedestal 0.1       mean   +4.6  >10pp  47.9%  surviving  43.7%  rank r vs baseline 0.992
+S2  pedestal 0.2       mean   +4.8  >10pp  47.0%  surviving  42.7%  rank r vs baseline 0.962
+S2  pedestal 0.3       mean   +3.9  >10pp  40.1%  surviving  42.1%  rank r vs baseline 0.954
+
+S3  cosine (baseline)  mean   +5.5  >10pp  46.7%  surviving  44.3%  rank r vs baseline 1.000
+S3  |cos t|^0.5        mean   +5.8  >10pp  45.3%  surviving  42.8%  rank r vs baseline 0.974
+S3  |cos t|^2          mean   +4.7  >10pp  50.6%  surviving  45.8%  rank r vs baseline 0.987
+S3  pedestal 0.1       mean   +5.4  >10pp  44.9%  surviving  44.4%  rank r vs baseline 0.973
+S3  pedestal 0.2       mean   +4.9  >10pp  38.0%  surviving  44.0%  rank r vs baseline 0.924
+S3  pedestal 0.3       mean   +4.3  >10pp  35.1%  surviving  43.8%  rank r vs baseline 0.882
+
+M1  cosine (baseline)  mean   +8.6  >10pp  46.6%  surviving  57.2%  rank r vs baseline 1.000
+M1  |cos t|^0.5        mean   +8.8  >10pp  45.1%  surviving  55.0%  rank r vs baseline 0.983
+M1  |cos t|^2          mean   +7.5  >10pp  50.4%  surviving  59.5%  rank r vs baseline 0.982
+M1  pedestal 0.1       mean   +9.0  >10pp  45.9%  surviving  57.0%  rank r vs baseline 0.992
+M1  pedestal 0.2       mean   +9.1  >10pp  39.8%  surviving  56.1%  rank r vs baseline 0.959
+M1  pedestal 0.3       mean   +9.5  >10pp  43.6%  surviving  55.7%  rank r vs baseline 0.764
+
+M2  cosine (baseline)  mean   +6.7  >10pp  46.9%  surviving  58.0%  rank r vs baseline 1.000
+M2  |cos t|^0.5        mean   +6.3  >10pp  42.3%  surviving  56.6%  rank r vs baseline 0.986
+M2  |cos t|^2          mean   +6.3  >10pp  47.7%  surviving  59.5%  rank r vs baseline 0.980
+M2  pedestal 0.1       mean   +6.8  >10pp  42.3%  surviving  58.1%  rank r vs baseline 0.989
+M2  pedestal 0.2       mean   +6.3  >10pp  36.9%  surviving  58.0%  rank r vs baseline 0.977
+M2  pedestal 0.3       mean   +6.5  >10pp  37.7%  surviving  57.8%  rank r vs baseline 0.891
+
+M3  cosine (baseline)  mean   +8.7  >10pp  48.6%  surviving  70.7%  rank r vs baseline 1.000
+M3  |cos t|^0.5        mean   +8.3  >10pp  45.0%  surviving  69.2%  rank r vs baseline 0.985
+M3  |cos t|^2          mean   +8.6  >10pp  49.3%  surviving  72.2%  rank r vs baseline 0.978
+M3  pedestal 0.1       mean   +8.4  >10pp  45.0%  surviving  70.7%  rank r vs baseline 0.993
+M3  pedestal 0.2       mean   +7.6  >10pp  44.3%  surviving  70.5%  rank r vs baseline 0.989
+M3  pedestal 0.3       mean   +6.6  >10pp  42.1%  surviving  70.2%  rank r vs baseline 0.968
+
+C1  cosine (baseline)  mean   -8.9  >10pp  51.2%  surviving  82.6%  rank r vs baseline 1.000
+C1  |cos t|^0.5        mean   -6.9  >10pp  42.9%  surviving  78.2%  rank r vs baseline 0.971
+C1  |cos t|^2          mean   -9.6  >10pp  51.2%  surviving  85.6%  rank r vs baseline 0.984
+C1  pedestal 0.1       mean   -8.9  >10pp  50.0%  surviving  82.4%  rank r vs baseline 0.999
+C1  pedestal 0.2       mean   -8.9  >10pp  48.8%  surviving  81.5%  rank r vs baseline 0.993
+C1  pedestal 0.3       mean   -8.2  >10pp  44.0%  surviving  79.9%  rank r vs baseline 0.987
+
+C2  cosine (baseline)  mean   -8.2  >10pp  51.2%  surviving  79.6%  rank r vs baseline 1.000
+C2  |cos t|^0.5        mean   -4.2  >10pp  40.5%  surviving  73.1%  rank r vs baseline 0.982
+C2  |cos t|^2          mean   -9.3  >10pp  53.6%  surviving  84.0%  rank r vs baseline 0.980
+C2  pedestal 0.1       mean   -8.3  >10pp  50.0%  surviving  79.6%  rank r vs baseline 1.000
+C2  pedestal 0.2       mean   -8.5  >10pp  50.0%  surviving  79.4%  rank r vs baseline 0.998
+C2  pedestal 0.3       mean   -7.8  >10pp  48.8%  surviving  77.9%  rank r vs baseline 0.992
+
+C3  cosine (baseline)  mean   -4.1  >10pp  66.2%  surviving  70.9%  rank r vs baseline 1.000
+C3  |cos t|^0.5        mean   -1.6  >10pp  54.1%  surviving  64.5%  rank r vs baseline 0.960
+C3  |cos t|^2          mean   -3.6  >10pp  68.9%  surviving  75.2%  rank r vs baseline 0.971
+C3  pedestal 0.1       mean   -4.2  >10pp  66.2%  surviving  70.9%  rank r vs baseline 1.000
+C3  pedestal 0.2       mean   -5.3  >10pp  66.2%  surviving  70.6%  rank r vs baseline 0.999
+C3  pedestal 0.3       mean   -5.8  >10pp  64.9%  surviving  69.3%  rank r vs baseline 0.990
+
+wrote model_calc/projection_robustness.json
